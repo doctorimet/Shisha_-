@@ -1,0 +1,8 @@
+namespace VirusSimulator
+{
+    [default_interface]
+    runtimeclass WorldCreator : Microsoft.UI.Xaml.Window
+    {
+        WorldCreator();
+    }
+}

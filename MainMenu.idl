@@ -1,0 +1,8 @@
+namespace VirusSimulator
+{
+    [default_interface]
+    runtimeclass MainMenu : Microsoft.UI.Xaml.Window
+    {
+        MainMenu();
+    }
+}
